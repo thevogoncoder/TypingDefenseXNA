@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<XnaContent>
+	<Asset Type="System.Collections.Generic.List[TypingDefense.AbstractWord]">
+<Item>
+	<Speed>99</Speed>
+	<Text>rofl</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>99</Speed>
+	<Text>pwnd</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>82</Speed>
+	<Text>ownd</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>85</Speed>
+	<Text>stfu</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>81</Speed>
+	<Text>rtfm</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>85</Speed>
+	<Text>noob</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>99</Speed>
+	<Text>leet</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>95</Speed>
+	<Text>zerg</Text>
+	<Cost>0</Cost>
+	<Damage>10</Damage>
+</Item>
+<Item>
+	<Speed>85</Speed>
+	<Text>rush</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>80</Speed>
+	<Text>asap</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>83</Speed>
+	<Text>dftt</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>80</Speed>
+	<Text>diaf</Text>
+	<Cost>0</Cost>
+	<Damage>10</Damage>
+</Item>
+<Item>
+	<Speed>84</Speed>
+	<Text>foad</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>80</Speed>
+	<Text>foaf</Text>
+	<Cost>0</Cost>
+	<Damage>10</Damage>
+</Item>
+<Item>
+	<Speed>90</Speed>
+	<Text>glhf</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>99</Speed>
+	<Text>gggl</Text>
+	<Cost>0</Cost>
+	<Damage>10</Damage>
+</Item>
+<Item>
+	<Speed>94</Speed>
+	<Text>graz</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>80</Speed>
+	<Text>gtfo</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>96</Speed>
+	<Text>kthx</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>83</Speed>
+	<Text>lmao</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>88</Speed>
+	<Text>newb</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>94</Speed>
+	<Text>nvmd</Text>
+	<Cost>0</Cost>
+	<Damage>10</Damage>
+</Item>
+<Item>
+	<Speed>94</Speed>
+	<Text>orly</Text>
+	<Cost>0</Cost>
+	<Damage>9</Damage>
+</Item>
+<Item>
+	<Speed>89</Speed>
+	<Text>omfg</Text>
+	<Cost>0</Cost>
+	<Damage>9</Damage>
+</Item>
+<Item>
+	<Speed>83</Speed>
+	<Text>onoz</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>97</Speed>
+	<Text>pron</Text>
+	<Cost>0</Cost>
+	<Damage>10</Damage>
+</Item>
+<Item>
+	<Speed>100</Speed>
+	<Text>ping</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>92</Speed>
+	<Text>nsfw</Text>
+	<Cost>0</Cost>
+	<Damage>10</Damage>
+</Item>
+<Item>
+	<Speed>95</Speed>
+	<Text>thnx</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>83</Speed>
+	<Text>woot</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>89</Speed>
+	<Text>zomg</Text>
+	<Cost>0</Cost>
+	<Damage>10</Damage>
+</Item>
+
+  </Asset>
+</XnaContent>

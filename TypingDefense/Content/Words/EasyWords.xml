@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<XnaContent>
+	<Asset Type="System.Collections.Generic.List[System.String]">
+		<Item>lol, 10, 600</Item>
+		<Item>mama</Item>
+		<Item>papa</Item>
+		<Item>asdf</Item>
+	</Asset>
+</XnaContent>

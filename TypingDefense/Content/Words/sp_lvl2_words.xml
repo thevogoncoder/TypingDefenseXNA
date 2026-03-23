@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<XnaContent>
+	<Asset Type="System.Collections.Generic.List[TypingDefense.AbstractWord]">
+<Item>
+	<Speed>41</Speed>
+	<Text>aa</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>40</Speed>
+	<Text>ab</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>ad</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>47</Speed>
+	<Text>ae</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>48</Speed>
+	<Text>ag</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>44</Speed>
+	<Text>ah</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>47</Speed>
+	<Text>ai</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>49</Speed>
+	<Text>al</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>48</Speed>
+	<Text>am</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>an</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>48</Speed>
+	<Text>ar</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>49</Speed>
+	<Text>as</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>at</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>40</Speed>
+	<Text>aw</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>ax</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>ay</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>ba</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>49</Speed>
+	<Text>be</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>bi</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>bo</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>by</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>42</Speed>
+	<Text>de</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>46</Speed>
+	<Text>do</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>49</Speed>
+	<Text>ed</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>47</Speed>
+	<Text>ef</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>eh</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>el</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>em</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>en</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>er</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>40</Speed>
+	<Text>es</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>46</Speed>
+	<Text>et</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>50</Speed>
+	<Text>ex</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>50</Speed>
+	<Text>fa</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>49</Speed>
+	<Text>fe</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>50</Speed>
+	<Text>go</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>42</Speed>
+	<Text>ha</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>he</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>49</Speed>
+	<Text>hi</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>hm</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>50</Speed>
+	<Text>ho</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>44</Speed>
+	<Text>id</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>46</Speed>
+	<Text>if</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>in</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>50</Speed>
+	<Text>is</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>it</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>50</Speed>
+	<Text>jo</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>ka</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>49</Speed>
+	<Text>ki</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>la</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>47</Speed>
+	<Text>li</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>lo</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>46</Speed>
+	<Text>ma</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>me</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>44</Speed>
+	<Text>mi</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>mm</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>47</Speed>
+	<Text>mo</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>mu</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>40</Speed>
+	<Text>my</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>49</Speed>
+	<Text>na</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>50</Speed>
+	<Text>ne</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>no</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>42</Speed>
+	<Text>nu</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>od</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>42</Speed>
+	<Text>oe</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>44</Speed>
+	<Text>of</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>48</Speed>
+	<Text>oh</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>47</Speed>
+	<Text>oi</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>42</Speed>
+	<Text>om</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>on</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>44</Speed>
+	<Text>op</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>or</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>47</Speed>
+	<Text>os</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>42</Speed>
+	<Text>ow</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>49</Speed>
+	<Text>ox</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>46</Speed>
+	<Text>oy</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>pa</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>pe</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>50</Speed>
+	<Text>pi</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>qi</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>50</Speed>
+	<Text>re</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>47</Speed>
+	<Text>sh</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>si</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>47</Speed>
+	<Text>so</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>ta</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>ti</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>48</Speed>
+	<Text>to</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>49</Speed>
+	<Text>uh</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>um</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>47</Speed>
+	<Text>un</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>up</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>48</Speed>
+	<Text>us</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>41</Speed>
+	<Text>ut</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>40</Speed>
+	<Text>we</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>50</Speed>
+	<Text>wo</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>42</Speed>
+	<Text>xi</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>40</Speed>
+	<Text>xu</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>ya</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>42</Speed>
+	<Text>ye</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>50</Speed>
+	<Text>yo</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>48</Speed>
+	<Text>za</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+
+  </Asset>
+</XnaContent>

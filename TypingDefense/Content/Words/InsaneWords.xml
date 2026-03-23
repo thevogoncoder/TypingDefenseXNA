@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<XnaContent>
+	<Asset Type="System.Collections.Generic.List[System.String]">
+		<Item>RomeoMustDie</Item>
+		<Item>TypingDefence</Item>
+		<Item>P0rnStar</Item>
+	</Asset>
+</XnaContent>

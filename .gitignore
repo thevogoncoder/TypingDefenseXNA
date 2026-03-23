@@ -1,0 +1,21 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio
+*.suo
+*.user
+*.sln.cache
+*.ncb
+*.aps
+
+# XNA content pipeline outputs
+*.xnb
+
+# Legacy CVS
+.cvsignore
+
+# Eclipse project file
+.project

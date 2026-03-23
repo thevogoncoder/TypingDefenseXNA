@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<XnaContent>
+	<Asset Type="System.Collections.Generic.List[TypingDefense.AbstractWord]">
+<Item>
+	<Speed>20</Speed>
+	<Text>a</Text>
+	<Cost>0</Cost>
+	<Damage>2</Damage>
+</Item>
+<Item>
+	<Speed>25</Speed>
+	<Text>b</Text>
+	<Cost>0</Cost>
+	<Damage>2</Damage>
+</Item>
+<Item>
+	<Speed>20</Speed>
+	<Text>c</Text>
+	<Cost>0</Cost>
+	<Damage>1</Damage>
+</Item>
+<Item>
+	<Speed>22</Speed>
+	<Text>d</Text>
+	<Cost>0</Cost>
+	<Damage>2</Damage>
+</Item>
+<Item>
+	<Speed>23</Speed>
+	<Text>e</Text>
+	<Cost>0</Cost>
+	<Damage>1</Damage>
+</Item>
+<Item>
+	<Speed>24</Speed>
+	<Text>f</Text>
+	<Cost>0</Cost>
+	<Damage>2</Damage>
+</Item>
+<Item>
+	<Speed>24</Speed>
+	<Text>g</Text>
+	<Cost>0</Cost>
+	<Damage>2</Damage>
+</Item>
+<Item>
+	<Speed>20</Speed>
+	<Text>h</Text>
+	<Cost>0</Cost>
+	<Damage>2</Damage>
+</Item>
+<Item>
+	<Speed>23</Speed>
+	<Text>i</Text>
+	<Cost>0</Cost>
+	<Damage>2</Damage>
+</Item>
+<Item>
+	<Speed>20</Speed>
+	<Text>j</Text>
+	<Cost>0</Cost>
+	<Damage>2</Damage>
+</Item>
+<Item>
+	<Speed>21</Speed>
+	<Text>k</Text>
+	<Cost>0</Cost>
+	<Damage>1</Damage>
+</Item>
+<Item>
+	<Speed>23</Speed>
+	<Text>l</Text>
+	<Cost>0</Cost>
+	<Damage>1</Damage>
+</Item>
+<Item>
+	<Speed>24</Speed>
+	<Text>m</Text>
+	<Cost>0</Cost>
+	<Damage>1</Damage>
+</Item>
+<Item>
+	<Speed>23</Speed>
+	<Text>n</Text>
+	<Cost>0</Cost>
+	<Damage>1</Damage>
+</Item>
+<Item>
+	<Speed>23</Speed>
+	<Text>o</Text>
+	<Cost>0</Cost>
+	<Damage>2</Damage>
+</Item>
+<Item>
+	<Speed>25</Speed>
+	<Text>p</Text>
+	<Cost>0</Cost>
+	<Damage>1</Damage>
+</Item>
+<Item>
+	<Speed>21</Speed>
+	<Text>q</Text>
+	<Cost>0</Cost>
+	<Damage>1</Damage>
+</Item>
+<Item>
+	<Speed>21</Speed>
+	<Text>r</Text>
+	<Cost>0</Cost>
+	<Damage>1</Damage>
+</Item>
+<Item>
+	<Speed>21</Speed>
+	<Text>s</Text>
+	<Cost>0</Cost>
+	<Damage>1</Damage>
+</Item>
+<Item>
+	<Speed>23</Speed>
+	<Text>t</Text>
+	<Cost>0</Cost>
+	<Damage>2</Damage>
+</Item>
+<Item>
+	<Speed>22</Speed>
+	<Text>u</Text>
+	<Cost>0</Cost>
+	<Damage>2</Damage>
+</Item>
+<Item>
+	<Speed>23</Speed>
+	<Text>v</Text>
+	<Cost>0</Cost>
+	<Damage>1</Damage>
+</Item>
+<Item>
+	<Speed>21</Speed>
+	<Text>w</Text>
+	<Cost>0</Cost>
+	<Damage>2</Damage>
+</Item>
+<Item>
+	<Speed>22</Speed>
+	<Text>x</Text>
+	<Cost>0</Cost>
+	<Damage>1</Damage>
+</Item>
+<Item>
+	<Speed>21</Speed>
+	<Text>y</Text>
+	<Cost>0</Cost>
+	<Damage>2</Damage>
+</Item>
+<Item>
+	<Speed>22</Speed>
+	<Text>z</Text>
+	<Cost>0</Cost>
+	<Damage>1</Damage>
+</Item>
+
+  </Asset>
+</XnaContent>

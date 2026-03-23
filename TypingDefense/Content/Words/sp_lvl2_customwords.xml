@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<XnaContent>
+	<Asset Type="System.Collections.Generic.List[TypingDefense.AbstractWord]">
+<Item>
+	<Speed>42</Speed>
+	<Text>fu</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>tt</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>48</Speed>
+	<Text>nt</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>49</Speed>
+	<Text>cu</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>46</Speed>
+	<Text>gg</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>47</Speed>
+	<Text>gl</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>hf</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>42</Speed>
+	<Text>gj</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>40</Speed>
+	<Text>wp</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>44</Speed>
+	<Text>hp</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>rl</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>vl</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>43</Speed>
+	<Text>jk</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>45</Speed>
+	<Text>np</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>47</Speed>
+	<Text>pw</Text>
+	<Cost>0</Cost>
+	<Damage>3</Damage>
+</Item>
+<Item>
+	<Speed>46</Speed>
+	<Text>ty</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>44</Speed>
+	<Text>wb</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>47</Speed>
+	<Text>cs</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+
+  </Asset>
+</XnaContent>

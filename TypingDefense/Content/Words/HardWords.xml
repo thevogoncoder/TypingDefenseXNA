@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<XnaContent>
+	<Asset Type="System.Collections.Generic.List[System.String]">
+		<Item>princess</Item>
+		<Item>skyscraper</Item>
+		<Item>flagship</Item>
+		<Item>dickhead</Item>
+	</Asset>
+</XnaContent>

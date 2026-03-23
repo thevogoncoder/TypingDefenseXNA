@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<XnaContent>
+	<Asset Type="System.Collections.Generic.List[TypingDefense.AbstractWord]">
+<Item>
+	<Speed>138</Speed>
+	<Text>ownage</Text>
+	<Cost>0</Cost>
+	<Damage>12</Damage>
+</Item>
+<Item>
+	<Speed>123</Speed>
+	<Text>pwnage</Text>
+	<Cost>0</Cost>
+	<Damage>11</Damage>
+</Item>
+<Item>
+	<Speed>122</Speed>
+	<Text>camper</Text>
+	<Cost>0</Cost>
+	<Damage>13</Damage>
+</Item>
+<Item>
+	<Speed>147</Speed>
+	<Text>pylons</Text>
+	<Cost>0</Cost>
+	<Damage>16</Damage>
+</Item>
+<Item>
+	<Speed>144</Speed>
+	<Text>flamer</Text>
+	<Cost>0</Cost>
+	<Damage>11</Damage>
+</Item>
+<Item>
+	<Speed>139</Speed>
+	<Text>lurker</Text>
+	<Cost>0</Cost>
+	<Damage>12</Damage>
+</Item>
+<Item>
+	<Speed>137</Speed>
+	<Text>mmorpg</Text>
+	<Cost>0</Cost>
+	<Damage>15</Damage>
+</Item>
+<Item>
+	<Speed>147</Speed>
+	<Text>newbie</Text>
+	<Cost>0</Cost>
+	<Damage>13</Damage>
+</Item>
+<Item>
+	<Speed>142</Speed>
+	<Text>omgwtf</Text>
+	<Cost>0</Cost>
+	<Damage>16</Damage>
+</Item>
+<Item>
+	<Speed>144</Speed>
+	<Text>roflol</Text>
+	<Cost>0</Cost>
+	<Damage>9</Damage>
+</Item>
+
+  </Asset>
+</XnaContent>

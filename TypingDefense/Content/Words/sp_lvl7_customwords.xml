@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<XnaContent>
+	<Asset Type="System.Collections.Generic.List[TypingDefense.AbstractWord]">
+<Item>
+	<Speed>157</Speed>
+	<Text>noobish</Text>
+	<Cost>0</Cost>
+	<Damage>16</Damage>
+</Item>
+<Item>
+	<Speed>140</Speed>
+	<Text>kthxbai</Text>
+	<Cost>0</Cost>
+	<Damage>10</Damage>
+</Item>
+<Item>
+	<Speed>168</Speed>
+	<Text>niceone</Text>
+	<Cost>0</Cost>
+	<Damage>11</Damage>
+</Item>
+<Item>
+	<Speed>172</Speed>
+	<Text>roflmao</Text>
+	<Cost>0</Cost>
+	<Damage>11</Damage>
+</Item>
+
+  </Asset>
+</XnaContent>

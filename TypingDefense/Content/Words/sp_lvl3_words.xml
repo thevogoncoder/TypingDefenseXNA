@@ -1,0 +1,6096 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<XnaContent>
+	<Asset Type="System.Collections.Generic.List[TypingDefense.AbstractWord]">
+<Item>
+	<Speed>60</Speed>
+	<Text>aah</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>aal</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>aas</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>aba</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>abo</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>abs</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>aby</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>ace</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>act</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>add</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>ado</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>ads</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>adz</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>aff</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>aft</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>aga</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>age</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>ago</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>ags</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>aha</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>ahi</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>ahs</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>aid</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>ail</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>aim</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>ain</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>air</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>ais</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>ait</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>ala</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>alb</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>ale</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>all</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>alp</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>als</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>alt</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>ama</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>ami</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>amp</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>amu</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>ana</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>and</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>ane</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>ani</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>ant</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>any</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>ape</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>apo</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>app</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>apt</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>arb</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>arc</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>are</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>arf</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>ark</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>arm</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>ars</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>art</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>ash</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>ask</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>asp</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>ass</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>ate</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>att</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>auk</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>ava</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>ave</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>avo</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>awa</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>awe</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>awl</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>awn</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>axe</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>aye</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>ays</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>azo</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>baa</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>bad</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>bag</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>bah</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>bal</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>bam</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>ban</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>bap</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>bar</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>bas</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>bat</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>bay</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>bed</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>bee</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>beg</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>bel</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>ben</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>bes</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>bet</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>bey</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>bib</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>bid</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>big</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>bin</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>bio</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>bis</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>bit</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>biz</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>boa</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>bob</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>bod</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>bog</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>boo</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>bop</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>bos</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>bot</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>bow</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>box</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>boy</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>bra</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>bro</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>brr</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>bub</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>bud</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>bug</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>bum</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>bun</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>bur</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>bus</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>but</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>buy</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>bye</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>bys</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>cab</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>cad</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>cam</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>can</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>cap</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>car</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>cat</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>caw</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>cay</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>cee</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>cel</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>cep</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>chi</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>cig</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>cis</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>cob</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>cod</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>cog</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>col</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>con</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>coo</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>cop</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>cor</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>cos</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>cot</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>cow</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>cox</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>coy</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>coz</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>cru</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>cry</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>cub</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>cud</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>cue</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>cum</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>cup</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>cur</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>cut</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>cwm</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>dab</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>dad</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>dag</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>dah</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>dak</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>dal</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>dam</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>dan</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>dap</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>daw</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>day</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>deb</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>dee</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>def</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>del</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>den</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>dev</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>dew</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>dex</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>dey</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>dib</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>did</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>die</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>dif</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>dig</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>dim</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>din</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>dip</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>dis</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>dit</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>doc</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>doe</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>dog</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>dol</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>dom</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>don</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>dor</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>dos</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>dot</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>dow</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>dry</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>dub</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>dud</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>due</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>dug</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>duh</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>dui</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>dun</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>duo</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>dup</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>dye</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>ear</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>eat</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>eau</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>ebb</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>ecu</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>edh</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>eds</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>eek</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>eel</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>eff</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>efs</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>eft</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>egg</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>ego</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>eke</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>eld</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>elf</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>elk</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>ell</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>elm</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>els</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>eme</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>ems</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>emu</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>end</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>eng</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>ens</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>eon</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>era</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>ere</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>erg</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>ern</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>err</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>ers</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>ess</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>eta</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>eth</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>eve</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>ewe</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>eye</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>fab</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>fad</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>fag</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>fan</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>far</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>fas</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>fat</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>fax</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>fay</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>fed</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>fee</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>feh</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>fem</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>fen</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>fer</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>fes</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>fet</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>feu</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>few</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>fey</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>fez</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>fib</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>fid</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>fie</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>fig</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>fil</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>fin</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>fir</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>fit</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>fix</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>fiz</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>flu</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>fly</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>fob</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>foe</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>fog</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>foh</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>fon</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>fop</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>for</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>fou</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>fox</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>foy</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>fro</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>fry</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>fub</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>fud</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>fug</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>fun</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>fur</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>gab</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>gad</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>gae</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>gag</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>gal</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>gam</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>gan</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>gap</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>gar</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>gas</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>gat</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>gay</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>ged</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>gee</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>gel</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>gem</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>gen</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>get</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>gey</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>ghi</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>gib</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>gid</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>gie</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>gig</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>gin</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>gip</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>git</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>gnu</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>goa</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>gob</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>god</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>goo</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>gor</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>gos</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>got</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>gox</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>goy</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>gul</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>gum</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>gun</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>gut</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>guv</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>guy</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>gym</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>gyp</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>had</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>hae</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>hag</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>hah</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>haj</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>ham</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>hao</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>hap</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>has</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>hat</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>haw</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>hay</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>heh</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>hem</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>hen</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>hep</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>her</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>hes</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>het</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>hew</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>hex</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>hey</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>hic</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>hid</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>hie</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>him</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>hin</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>hip</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>his</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>hit</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>hmm</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>hob</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>hod</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>hoe</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>hog</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>hon</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>hop</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>hos</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>hot</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>how</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>hoy</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>hub</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>hue</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>hug</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>huh</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>hum</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>hun</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>hup</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>hut</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>hyp</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>ice</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>ich</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>ick</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>icy</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>ids</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>iff</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>ifs</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>igg</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>ilk</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>ill</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>imp</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>ink</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>inn</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>ins</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>ion</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>ire</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>irk</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>ism</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>its</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>ivy</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>jab</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>jag</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>jam</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>jar</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>jaw</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>jay</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>jee</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>jet</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>jeu</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>jew</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>jib</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>jig</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>jin</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>job</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>joe</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>jog</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>jot</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>jow</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>joy</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>jug</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>jun</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>jus</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>jut</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>kab</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>kae</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>kaf</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>kas</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>kat</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>kay</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>kea</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>kef</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>keg</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>ken</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>kep</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>kex</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>key</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>khi</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>kid</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>kif</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>kin</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>kip</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>kir</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>kis</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>kit</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>koa</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>kob</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>koi</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>kop</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>kor</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>kos</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>kue</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>kye</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>lab</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>lac</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>lad</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>lag</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>lam</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>lap</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>lar</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>las</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>lat</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>lav</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>law</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>lax</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>lay</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>lea</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>led</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>lee</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>leg</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>lei</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>lek</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>les</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>let</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>leu</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>lev</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>lex</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>ley</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>lez</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>lib</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>lid</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>lie</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>lin</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>lip</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>lis</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>lit</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>lob</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>log</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>loo</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>lop</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>lot</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>low</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>lox</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>lug</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>lum</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>luv</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>lux</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>lye</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>mac</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>mad</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>mae</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>mag</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>man</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>map</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>mar</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>mas</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>mat</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>maw</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>max</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>may</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>med</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>meg</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>mel</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>mem</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>men</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>met</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>mew</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>mho</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>mib</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>mic</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>mid</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>mig</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>mil</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>mim</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>mir</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>mis</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>mix</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>moa</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>mob</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>moc</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>mod</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>mog</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>mol</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>mom</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>mon</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>moo</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>mop</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>mor</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>mos</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>mot</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>mow</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>mud</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>mug</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>mum</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>mun</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>mus</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>mut</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>myc</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>nab</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>nae</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>nag</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>nah</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>nam</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>nan</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>nap</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>naw</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>nay</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>neb</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>nee</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>neg</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>net</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>new</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>nib</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>nil</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>nim</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>nip</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>nit</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>nix</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>nob</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>nod</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>nog</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>noh</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>nom</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>noo</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>nor</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>nos</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>not</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>now</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>nth</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>nub</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>nun</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>nus</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>nut</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>oaf</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>oak</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>oar</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>oat</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>oba</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>obe</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>obi</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>oca</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>oda</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>odd</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>ode</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>ods</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>oes</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>off</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>oft</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>ohm</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>oho</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>ohs</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>oil</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>oka</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>oke</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>old</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>ole</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>oms</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>one</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>ono</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>ons</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>ooh</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>oot</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>ope</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>ops</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>opt</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>ora</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>orb</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>orc</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>ore</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>ors</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>ort</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>ose</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>oud</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>our</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>out</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>ova</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>owe</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>owl</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>own</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>oxo</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>oxy</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>pac</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>pad</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>pah</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>pal</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>pam</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>pan</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>pap</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>par</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>pas</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>pat</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>paw</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>pax</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>pay</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>pea</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>pec</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>ped</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>pee</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>peg</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>peh</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>pen</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>pep</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>per</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>pes</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>pet</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>pew</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>phi</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>pht</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>pia</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>pic</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>pie</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>pig</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>pin</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>pip</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>pis</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>pit</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>piu</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>pix</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>ply</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>pod</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>poh</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>poi</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>pol</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>pom</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>poo</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>pop</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>pot</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>pow</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>pox</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>pro</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>pry</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>psi</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>pst</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>pub</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>pud</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>pug</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>pul</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>pun</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>pup</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>pur</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>pus</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>put</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>pya</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>pye</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>pyx</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>qat</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>qis</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>qua</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>rad</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>rag</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>rah</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>rai</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>raj</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>ram</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>ran</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>rap</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>ras</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>rat</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>raw</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>rax</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>ray</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>reb</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>rec</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>red</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>ree</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>ref</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>reg</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>rei</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>rem</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>rep</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>res</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>ret</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>rev</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>rex</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>rho</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>ria</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>rib</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>rid</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>rif</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>rig</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>rim</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>rin</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>rip</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>rob</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>roc</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>rod</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>roe</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>rom</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>rot</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>row</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>rub</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>rue</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>rug</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>rum</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>run</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>rut</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>rya</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>rye</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>sab</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>sac</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>sad</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>sae</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>sag</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>sal</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>sap</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>sat</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>sau</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>saw</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>sax</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>say</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>sea</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>sec</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>see</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>seg</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>sei</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>sel</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>sen</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>ser</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>set</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>sew</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>sex</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>sha</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>she</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>shh</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>shy</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>sib</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>sic</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>sim</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>sin</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>sip</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>sir</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>sis</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>sit</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>six</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>ska</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>ski</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>sky</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>sly</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>sob</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>sod</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>sol</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>som</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>son</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>sop</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>sos</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>sot</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>sou</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>sow</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>sox</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>soy</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>spa</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>spy</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>sri</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>sty</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>sub</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>sue</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>suk</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>sum</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>sun</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>sup</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>suq</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>syn</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>tab</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>tad</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>tae</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>tag</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>taj</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>tam</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>tan</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>tao</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>tap</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>tar</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>tas</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>tat</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>tau</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>tav</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>taw</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>tax</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>tea</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>ted</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>tee</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>teg</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>tel</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>ten</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>tet</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>tew</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>the</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>tho</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>thy</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>tic</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>tie</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>til</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>tin</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>tip</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>tis</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>tit</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>tod</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>toe</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>tog</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>tom</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>ton</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>too</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>top</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>tor</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>tot</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>tow</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>toy</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>try</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>tsk</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>tub</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>tug</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>tui</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>tun</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>tup</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>tut</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>tux</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>twa</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>two</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>tye</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>udo</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>ugh</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>uke</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>ulu</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>umm</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>ump</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>uns</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>upo</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>ups</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>urb</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>urd</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>urn</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>urp</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>use</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>uta</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>ute</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>uts</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>vac</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>van</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>var</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>vas</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>vat</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>vau</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>vav</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>vaw</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>vee</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>veg</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>vet</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>vex</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>via</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>vid</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>vie</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>vig</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>vim</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>vis</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>voe</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>vow</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>vox</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>vug</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>vum</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>wab</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>wad</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>wae</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>wag</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>wan</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>wap</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>war</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>was</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>wat</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>waw</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>wax</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>way</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>web</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>wed</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>wee</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>wen</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>wet</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>wha</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>who</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>why</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>wig</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>win</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>wis</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>wit</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>wiz</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>woe</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>wog</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>wok</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>won</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>woo</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>wop</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>wos</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>wot</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>wow</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>wry</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>wud</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>wye</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>wyn</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>xis</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>yag</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>yah</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>yak</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>yam</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>69</Speed>
+	<Text>yap</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>yar</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>yaw</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>yay</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>yea</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>yeh</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>yen</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>yep</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>yes</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>yet</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>yew</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>yid</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>yin</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>65</Speed>
+	<Text>yip</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>yob</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>yod</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>yok</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>68</Speed>
+	<Text>yom</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>yon</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>you</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>yow</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>67</Speed>
+	<Text>yuk</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>yum</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>72</Speed>
+	<Text>yup</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>62</Speed>
+	<Text>zag</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>zap</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>64</Speed>
+	<Text>zas</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>60</Speed>
+	<Text>zax</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>zed</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>70</Speed>
+	<Text>zee</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>zek</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>74</Speed>
+	<Text>zep</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>zig</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>zin</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>61</Speed>
+	<Text>zip</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>63</Speed>
+	<Text>zit</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+<Item>
+	<Speed>73</Speed>
+	<Text>zoa</Text>
+	<Cost>0</Cost>
+	<Damage>4</Damage>
+</Item>
+<Item>
+	<Speed>75</Speed>
+	<Text>zoo</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+<Item>
+	<Speed>66</Speed>
+	<Text>zuz</Text>
+	<Cost>0</Cost>
+	<Damage>6</Damage>
+</Item>
+<Item>
+	<Speed>71</Speed>
+	<Text>zzz</Text>
+	<Cost>0</Cost>
+	<Damage>5</Damage>
+</Item>
+
+  </Asset>
+</XnaContent>

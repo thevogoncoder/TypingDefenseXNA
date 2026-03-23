@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<XnaContent>
+	<Asset Type="System.Collections.Generic.List[TypingDefense.AbstractWord]">
+<Item>
+	<Speed>122</Speed>
+	<Text>owned</Text>
+	<Cost>0</Cost>
+	<Damage>13</Damage>
+</Item>
+<Item>
+	<Speed>114</Speed>
+	<Text>pwned</Text>
+	<Cost>0</Cost>
+	<Damage>13</Damage>
+</Item>
+<Item>
+	<Speed>104</Speed>
+	<Text>kiddy</Text>
+	<Cost>0</Cost>
+	<Damage>11</Damage>
+</Item>
+<Item>
+	<Speed>117</Speed>
+	<Text>afaik</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>109</Speed>
+	<Text>fmcdh</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>117</Speed>
+	<Text>fubar</Text>
+	<Cost>0</Cost>
+	<Damage>13</Damage>
+</Item>
+<Item>
+	<Speed>120</Speed>
+	<Text>haxor</Text>
+	<Cost>0</Cost>
+	<Damage>9</Damage>
+</Item>
+<Item>
+	<Speed>114</Speed>
+	<Text>ianal</Text>
+	<Cost>0</Cost>
+	<Damage>8</Damage>
+</Item>
+<Item>
+	<Speed>105</Speed>
+	<Text>dunno</Text>
+	<Cost>0</Cost>
+	<Damage>9</Damage>
+</Item>
+<Item>
+	<Speed>100</Speed>
+	<Text>lamer</Text>
+	<Cost>0</Cost>
+	<Damage>9</Damage>
+</Item>
+<Item>
+	<Speed>102</Speed>
+	<Text>lmfao</Text>
+	<Cost>0</Cost>
+	<Damage>12</Damage>
+</Item>
+<Item>
+	<Speed>102</Speed>
+	<Text>snafu</Text>
+	<Cost>0</Cost>
+	<Damage>12</Damage>
+</Item>
+<Item>
+	<Speed>104</Speed>
+	<Text>cyber</Text>
+	<Cost>0</Cost>
+	<Damage>7</Damage>
+</Item>
+
+  </Asset>
+</XnaContent>
